@@ -15,8 +15,8 @@
 
         <activity
             android:name=".ImeSwitcherActivity"
+            android:excludeFromRecents="true"
             android:exported="true"
-            android:label="@string/app_name"
             android:theme="@style/Theme.Transparent">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

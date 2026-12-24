@@ -33,6 +33,6 @@ class ImeSwitcherActivity : Activity() {
             Shell.cmd("am force-stop $packageName").exec()
         }
 
-        finish()
+        finishAndRemoveTask()
     }
 }
